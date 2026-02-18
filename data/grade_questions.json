@@ -1,0 +1,9966 @@
+[
+  {
+    "building_type_label": "위락시설",
+    "num_floors": 5,
+    "num_underground_floors": 1,
+    "total_floor_area": 2944,
+    "height": 16.4,
+    "correct_answer": "2급",
+    "explanation": [
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "판매시설",
+    "num_floors": 4,
+    "num_underground_floors": 1,
+    "total_floor_area": 9043,
+    "height": 12.2,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 10,
+    "num_underground_floors": 2,
+    "total_floor_area": 9993,
+    "height": 30.1,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 7,
+    "num_underground_floors": 1,
+    "total_floor_area": 12070,
+    "height": 21.8,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 10,
+    "num_underground_floors": 0,
+    "total_floor_area": 7916,
+    "height": 31.3,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 3,
+    "num_underground_floors": 0,
+    "total_floor_area": 2060,
+    "height": 10.2,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 52,
+    "num_underground_floors": 2,
+    "total_floor_area": 114365,
+    "height": 150.1,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 52층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 6,
+    "num_underground_floors": 0,
+    "total_floor_area": 12009,
+    "height": 20.6,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "창고시설",
+    "num_floors": 3,
+    "num_underground_floors": 1,
+    "total_floor_area": 12709,
+    "height": 9.5,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 35,
+    "num_underground_floors": 2,
+    "total_floor_area": 96849,
+    "height": 125.2,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 전체 37층(지상35+지하2) >= 30층",
+      "비아파트 높이 125m >= 120m"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 1,
+    "num_underground_floors": 1,
+    "total_floor_area": 981,
+    "height": 3.3,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "판매시설",
+    "num_floors": 4,
+    "num_underground_floors": 1,
+    "total_floor_area": 12988,
+    "height": 13.7,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "수련시설",
+    "num_floors": 21,
+    "num_underground_floors": 9,
+    "total_floor_area": 104053,
+    "height": 92.1,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 전체 30층(지상21+지하9) >= 30층",
+      "비아파트 연면적 104,053㎡ >= 100,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "교육연구시설",
+    "num_floors": 2,
+    "num_underground_floors": 0,
+    "total_floor_area": 1410,
+    "height": 6.9,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "수련시설",
+    "num_floors": 7,
+    "num_underground_floors": 0,
+    "total_floor_area": 13955,
+    "height": 22.6,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 56,
+    "num_underground_floors": 5,
+    "total_floor_area": 144799,
+    "height": 165.8,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 56층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "노유자시설",
+    "num_floors": 8,
+    "num_underground_floors": 3,
+    "total_floor_area": 45856,
+    "height": 27.0,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 45,856㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        true
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 60,
+    "num_underground_floors": 3,
+    "total_floor_area": 96505,
+    "height": 186.9,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 60층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 4,
+    "num_underground_floors": 0,
+    "total_floor_area": 11292,
+    "height": 13.8,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 7,
+    "num_underground_floors": 2,
+    "total_floor_area": 10847,
+    "height": 22.7,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 65,
+    "num_underground_floors": 2,
+    "total_floor_area": 88564,
+    "height": 192.4,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 65층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 19,
+    "num_underground_floors": 2,
+    "total_floor_area": 113447,
+    "height": 62.0,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 연면적 113,447㎡ >= 100,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 58,
+    "num_underground_floors": 5,
+    "total_floor_area": 128689,
+    "height": 164.9,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 58층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "판매시설",
+    "num_floors": 3,
+    "num_underground_floors": 2,
+    "total_floor_area": 14054,
+    "height": 9.8,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "의료시설",
+    "num_floors": 17,
+    "num_underground_floors": 4,
+    "total_floor_area": 8384,
+    "height": 59.3,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 17층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 19,
+    "num_underground_floors": 3,
+    "total_floor_area": 9918,
+    "height": 64.7,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 19층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 26,
+    "num_underground_floors": 3,
+    "total_floor_area": 62280,
+    "height": 137.5,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 높이 138m >= 120m"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 57,
+    "num_underground_floors": 4,
+    "total_floor_area": 90458,
+    "height": 179.1,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 57층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "의료시설",
+    "num_floors": 10,
+    "num_underground_floors": 0,
+    "total_floor_area": 3036,
+    "height": 30.8,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "판매시설",
+    "num_floors": 3,
+    "num_underground_floors": 0,
+    "total_floor_area": 1381,
+    "height": 9.8,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "판매시설",
+    "num_floors": 3,
+    "num_underground_floors": 0,
+    "total_floor_area": 1931,
+    "height": 10.5,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "위락시설",
+    "num_floors": 10,
+    "num_underground_floors": 0,
+    "total_floor_area": 10617,
+    "height": 34.6,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 4,
+    "num_underground_floors": 0,
+    "total_floor_area": 1256,
+    "height": 13.8,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 65,
+    "num_underground_floors": 4,
+    "total_floor_area": 130197,
+    "height": 205.9,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 65층 >= 50층",
+      "아파트 높이 206m >= 200m"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 19,
+    "num_underground_floors": 1,
+    "total_floor_area": 12999,
+    "height": 63.2,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 19층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "수련시설",
+    "num_floors": 33,
+    "num_underground_floors": 2,
+    "total_floor_area": 113092,
+    "height": 108.7,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 전체 35층(지상33+지하2) >= 30층",
+      "비아파트 연면적 113,092㎡ >= 100,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "노유자시설",
+    "num_floors": 14,
+    "num_underground_floors": 2,
+    "total_floor_area": 9939,
+    "height": 47.5,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 14층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        true
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 3,
+    "num_underground_floors": 1,
+    "total_floor_area": 1972,
+    "height": 9.2,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "수련시설",
+    "num_floors": 5,
+    "num_underground_floors": 2,
+    "total_floor_area": 17772,
+    "height": 16.1,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 17,772㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "의료시설",
+    "num_floors": 3,
+    "num_underground_floors": 0,
+    "total_floor_area": 5113,
+    "height": 10.4,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공장",
+    "num_floors": 8,
+    "num_underground_floors": 0,
+    "total_floor_area": 6944,
+    "height": 27.5,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "창고시설",
+    "num_floors": 9,
+    "num_underground_floors": 1,
+    "total_floor_area": 19142,
+    "height": 29.9,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 19,142㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 4,
+    "num_underground_floors": 1,
+    "total_floor_area": 1511,
+    "height": 14.0,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "판매시설",
+    "num_floors": 5,
+    "num_underground_floors": 1,
+    "total_floor_area": 2191,
+    "height": 16.9,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 9,
+    "num_underground_floors": 3,
+    "total_floor_area": 38506,
+    "height": 27.3,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 38,506㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 25,
+    "num_underground_floors": 3,
+    "total_floor_area": 123869,
+    "height": 80.4,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 연면적 123,869㎡ >= 100,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "노유자시설",
+    "num_floors": 18,
+    "num_underground_floors": 1,
+    "total_floor_area": 9109,
+    "height": 56.7,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 18층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        true
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "문화 및 집회시설",
+    "num_floors": 5,
+    "num_underground_floors": 1,
+    "total_floor_area": 19406,
+    "height": 15.6,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 19,406㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "위락시설",
+    "num_floors": 3,
+    "num_underground_floors": 1,
+    "total_floor_area": 11305,
+    "height": 9.9,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 34,
+    "num_underground_floors": 1,
+    "total_floor_area": 34334,
+    "height": 98.6,
+    "correct_answer": "1급",
+    "explanation": [
+      "아파트 지상 34층 >= 30층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 55,
+    "num_underground_floors": 5,
+    "total_floor_area": 138830,
+    "height": 166.3,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 55층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 2,
+    "num_underground_floors": 0,
+    "total_floor_area": 2169,
+    "height": 6.1,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 26,
+    "num_underground_floors": 4,
+    "total_floor_area": 111669,
+    "height": 161.5,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 전체 30층(지상26+지하4) >= 30층",
+      "비아파트 높이 162m >= 120m",
+      "비아파트 연면적 111,669㎡ >= 100,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 1,
+    "num_underground_floors": 0,
+    "total_floor_area": 2491,
+    "height": 3.4,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 63,
+    "num_underground_floors": 2,
+    "total_floor_area": 117700,
+    "height": 191.5,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 63층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "항공기 및 자동차 관련 시설",
+    "num_floors": 4,
+    "num_underground_floors": 2,
+    "total_floor_area": 12586,
+    "height": 12.3,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 1,
+    "num_underground_floors": 0,
+    "total_floor_area": 1653,
+    "height": 3.0,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 3,
+    "num_underground_floors": 0,
+    "total_floor_area": 2038,
+    "height": 9.1,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 43,
+    "num_underground_floors": 2,
+    "total_floor_area": 31140,
+    "height": 121.9,
+    "correct_answer": "1급",
+    "explanation": [
+      "아파트 지상 43층 >= 30층",
+      "아파트 높이 122m >= 120m"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "창고시설",
+    "num_floors": 3,
+    "num_underground_floors": 1,
+    "total_floor_area": 2377,
+    "height": 10.2,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "수련시설",
+    "num_floors": 1,
+    "num_underground_floors": 0,
+    "total_floor_area": 1705,
+    "height": 3.3,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 6,
+    "num_underground_floors": 2,
+    "total_floor_area": 4362,
+    "height": 20.3,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 46,
+    "num_underground_floors": 3,
+    "total_floor_area": 43228,
+    "height": 131.3,
+    "correct_answer": "1급",
+    "explanation": [
+      "아파트 지상 46층 >= 30층",
+      "아파트 높이 131m >= 120m"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 2,
+    "num_underground_floors": 0,
+    "total_floor_area": 1567,
+    "height": 7.0,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 3,
+    "num_underground_floors": 2,
+    "total_floor_area": 4513,
+    "height": 10.0,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 34,
+    "num_underground_floors": 1,
+    "total_floor_area": 31609,
+    "height": 101.7,
+    "correct_answer": "1급",
+    "explanation": [
+      "아파트 지상 34층 >= 30층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 48,
+    "num_underground_floors": 4,
+    "total_floor_area": 37766,
+    "height": 134.8,
+    "correct_answer": "1급",
+    "explanation": [
+      "아파트 지상 48층 >= 30층",
+      "아파트 높이 135m >= 120m"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 1,
+    "num_underground_floors": 0,
+    "total_floor_area": 1164,
+    "height": 3.1,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 1,
+    "num_underground_floors": 0,
+    "total_floor_area": 1545,
+    "height": 3.1,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 1,
+    "num_underground_floors": 1,
+    "total_floor_area": 385,
+    "height": 3.5,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공장",
+    "num_floors": 25,
+    "num_underground_floors": 10,
+    "total_floor_area": 99903,
+    "height": 108.0,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 전체 35층(지상25+지하10) >= 30층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "노유자시설",
+    "num_floors": 5,
+    "num_underground_floors": 0,
+    "total_floor_area": 507,
+    "height": 16.6,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급",
+      "간이스프링클러설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        true
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 17,
+    "num_underground_floors": 2,
+    "total_floor_area": 9440,
+    "height": 57.8,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 17층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "문화 및 집회시설",
+    "num_floors": 8,
+    "num_underground_floors": 0,
+    "total_floor_area": 3519,
+    "height": 25.5,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 4,
+    "num_underground_floors": 1,
+    "total_floor_area": 521,
+    "height": 13.3,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 17,
+    "num_underground_floors": 3,
+    "total_floor_area": 10136,
+    "height": 52.7,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 17층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 10,
+    "num_underground_floors": 1,
+    "total_floor_area": 5737,
+    "height": 31.8,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 33,
+    "num_underground_floors": 4,
+    "total_floor_area": 40106,
+    "height": 93.5,
+    "correct_answer": "1급",
+    "explanation": [
+      "아파트 지상 33층 >= 30층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 64,
+    "num_underground_floors": 4,
+    "total_floor_area": 134890,
+    "height": 183.1,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 64층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 19,
+    "num_underground_floors": 4,
+    "total_floor_area": 10853,
+    "height": 61.5,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 19층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 57,
+    "num_underground_floors": 5,
+    "total_floor_area": 114995,
+    "height": 181.4,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 57층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "교육연구시설",
+    "num_floors": 2,
+    "num_underground_floors": 0,
+    "total_floor_area": 1399,
+    "height": 6.4,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 2,
+    "num_underground_floors": 0,
+    "total_floor_area": 2461,
+    "height": 6.4,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "교육연구시설",
+    "num_floors": 13,
+    "num_underground_floors": 4,
+    "total_floor_area": 12216,
+    "height": 42.0,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 13층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "노유자시설",
+    "num_floors": 11,
+    "num_underground_floors": 4,
+    "total_floor_area": 8847,
+    "height": 37.5,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 11층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        true
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 5,
+    "num_underground_floors": 0,
+    "total_floor_area": 1679,
+    "height": 17.2,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 10,
+    "num_underground_floors": 1,
+    "total_floor_area": 23837,
+    "height": 30.3,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 23,837㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 24,
+    "num_underground_floors": 6,
+    "total_floor_area": 87601,
+    "height": 103.8,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 전체 30층(지상24+지하6) >= 30층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "교육연구시설",
+    "num_floors": 1,
+    "num_underground_floors": 0,
+    "total_floor_area": 2017,
+    "height": 3.3,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 3,
+    "num_underground_floors": 2,
+    "total_floor_area": 12605,
+    "height": 9.5,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 1,
+    "num_underground_floors": 0,
+    "total_floor_area": 1963,
+    "height": 3.2,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 30,
+    "num_underground_floors": 2,
+    "total_floor_area": 20973,
+    "height": 86.1,
+    "correct_answer": "1급",
+    "explanation": [
+      "아파트 지상 30층 >= 30층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "교육연구시설",
+    "num_floors": 10,
+    "num_underground_floors": 2,
+    "total_floor_area": 14811,
+    "height": 31.2,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 24,
+    "num_underground_floors": 10,
+    "total_floor_area": 89824,
+    "height": 103.4,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 전체 34층(지상24+지하10) >= 30층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "노유자시설",
+    "num_floors": 5,
+    "num_underground_floors": 1,
+    "total_floor_area": 37516,
+    "height": 17.0,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 37,516㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        true
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 19,
+    "num_underground_floors": 4,
+    "total_floor_area": 137837,
+    "height": 58.8,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 연면적 137,837㎡ >= 100,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "문화 및 집회시설",
+    "num_floors": 7,
+    "num_underground_floors": 2,
+    "total_floor_area": 11577,
+    "height": 22.5,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공장",
+    "num_floors": 14,
+    "num_underground_floors": 4,
+    "total_floor_area": 8744,
+    "height": 48.3,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 14층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 53,
+    "num_underground_floors": 3,
+    "total_floor_area": 107509,
+    "height": 165.6,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 53층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "의료시설",
+    "num_floors": 16,
+    "num_underground_floors": 1,
+    "total_floor_area": 9876,
+    "height": 54.6,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 16층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 8,
+    "num_underground_floors": 3,
+    "total_floor_area": 31263,
+    "height": 25.1,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 31,263㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "수련시설",
+    "num_floors": 1,
+    "num_underground_floors": 0,
+    "total_floor_area": 1598,
+    "height": 3.3,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "의료시설",
+    "num_floors": 21,
+    "num_underground_floors": 5,
+    "total_floor_area": 139785,
+    "height": 67.6,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 연면적 139,785㎡ >= 100,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 3,
+    "num_underground_floors": 0,
+    "total_floor_area": 1741,
+    "height": 9.8,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "교육연구시설",
+    "num_floors": 26,
+    "num_underground_floors": 7,
+    "total_floor_area": 81369,
+    "height": 108.1,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 전체 33층(지상26+지하7) >= 30층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "창고시설",
+    "num_floors": 7,
+    "num_underground_floors": 1,
+    "total_floor_area": 4037,
+    "height": 22.6,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 6,
+    "num_underground_floors": 2,
+    "total_floor_area": 13550,
+    "height": 19.5,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "종교시설",
+    "num_floors": 7,
+    "num_underground_floors": 2,
+    "total_floor_area": 7549,
+    "height": 23.8,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "교육연구시설",
+    "num_floors": 19,
+    "num_underground_floors": 2,
+    "total_floor_area": 10711,
+    "height": 62.3,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 19층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 58,
+    "num_underground_floors": 4,
+    "total_floor_area": 139597,
+    "height": 184.4,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 58층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "교육연구시설",
+    "num_floors": 5,
+    "num_underground_floors": 2,
+    "total_floor_area": 11949,
+    "height": 17.4,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 7,
+    "num_underground_floors": 3,
+    "total_floor_area": 45959,
+    "height": 21.4,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 45,959㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "수련시설",
+    "num_floors": 28,
+    "num_underground_floors": 3,
+    "total_floor_area": 110423,
+    "height": 124.1,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 전체 31층(지상28+지하3) >= 30층",
+      "비아파트 높이 124m >= 120m",
+      "비아파트 연면적 110,423㎡ >= 100,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 23,
+    "num_underground_floors": 3,
+    "total_floor_area": 137532,
+    "height": 75.2,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 연면적 137,532㎡ >= 100,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "노유자시설",
+    "num_floors": 31,
+    "num_underground_floors": 2,
+    "total_floor_area": 81385,
+    "height": 100.0,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 전체 33층(지상31+지하2) >= 30층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        true
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "수련시설",
+    "num_floors": 3,
+    "num_underground_floors": 2,
+    "total_floor_area": 11201,
+    "height": 9.8,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 3,
+    "num_underground_floors": 0,
+    "total_floor_area": 1177,
+    "height": 9.5,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "종교시설",
+    "num_floors": 32,
+    "num_underground_floors": 2,
+    "total_floor_area": 55376,
+    "height": 109.6,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 전체 34층(지상32+지하2) >= 30층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 8,
+    "num_underground_floors": 0,
+    "total_floor_area": 14008,
+    "height": 26.6,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 19,
+    "num_underground_floors": 4,
+    "total_floor_area": 12326,
+    "height": 63.7,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 19층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 39,
+    "num_underground_floors": 3,
+    "total_floor_area": 57972,
+    "height": 199.9,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 전체 42층(지상39+지하3) >= 30층",
+      "비아파트 높이 200m >= 120m"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 51,
+    "num_underground_floors": 5,
+    "total_floor_area": 89034,
+    "height": 160.7,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 51층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "판매시설",
+    "num_floors": 5,
+    "num_underground_floors": 2,
+    "total_floor_area": 45996,
+    "height": 16.8,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 45,996㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "창고시설",
+    "num_floors": 20,
+    "num_underground_floors": 3,
+    "total_floor_area": 14902,
+    "height": 69.2,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 20층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "문화 및 집회시설",
+    "num_floors": 20,
+    "num_underground_floors": 2,
+    "total_floor_area": 8571,
+    "height": 62.8,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 20층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 59,
+    "num_underground_floors": 4,
+    "total_floor_area": 111795,
+    "height": 176.1,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 59층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 8,
+    "num_underground_floors": 0,
+    "total_floor_area": 13252,
+    "height": 27.7,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "수련시설",
+    "num_floors": 8,
+    "num_underground_floors": 3,
+    "total_floor_area": 21231,
+    "height": 25.3,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 21,231㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "문화 및 집회시설",
+    "num_floors": 21,
+    "num_underground_floors": 12,
+    "total_floor_area": 114930,
+    "height": 102.1,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 전체 33층(지상21+지하12) >= 30층",
+      "비아파트 연면적 114,930㎡ >= 100,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 51,
+    "num_underground_floors": 5,
+    "total_floor_area": 137535,
+    "height": 147.6,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 51층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "판매시설",
+    "num_floors": 4,
+    "num_underground_floors": 0,
+    "total_floor_area": 5906,
+    "height": 12.8,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 10,
+    "num_underground_floors": 2,
+    "total_floor_area": 10701,
+    "height": 30.8,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 51,
+    "num_underground_floors": 5,
+    "total_floor_area": 109154,
+    "height": 146.9,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 51층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 3,
+    "num_underground_floors": 0,
+    "total_floor_area": 1916,
+    "height": 9.0,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 1,
+    "num_underground_floors": 0,
+    "total_floor_area": 1312,
+    "height": 3.1,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "노유자시설",
+    "num_floors": 10,
+    "num_underground_floors": 2,
+    "total_floor_area": 5501,
+    "height": 32.6,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        true
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "항공기 및 자동차 관련 시설",
+    "num_floors": 16,
+    "num_underground_floors": 3,
+    "total_floor_area": 10317,
+    "height": 51.1,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 16층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 65,
+    "num_underground_floors": 2,
+    "total_floor_area": 149822,
+    "height": 201.9,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 65층 >= 50층",
+      "아파트 높이 202m >= 200m"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 4,
+    "num_underground_floors": 1,
+    "total_floor_area": 870,
+    "height": 13.3,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "의료시설",
+    "num_floors": 5,
+    "num_underground_floors": 0,
+    "total_floor_area": 515,
+    "height": 15.4,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "위락시설",
+    "num_floors": 20,
+    "num_underground_floors": 4,
+    "total_floor_area": 101695,
+    "height": 60.9,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 연면적 101,695㎡ >= 100,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 15,
+    "num_underground_floors": 4,
+    "total_floor_area": 8703,
+    "height": 45.9,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 15층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 9,
+    "num_underground_floors": 1,
+    "total_floor_area": 6128,
+    "height": 30.3,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 2,
+    "num_underground_floors": 0,
+    "total_floor_area": 1868,
+    "height": 6.7,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "판매시설",
+    "num_floors": 9,
+    "num_underground_floors": 0,
+    "total_floor_area": 13004,
+    "height": 29.9,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 28,
+    "num_underground_floors": 7,
+    "total_floor_area": 77631,
+    "height": 118.4,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 전체 35층(지상28+지하7) >= 30층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 43,
+    "num_underground_floors": 4,
+    "total_floor_area": 56384,
+    "height": 126.9,
+    "correct_answer": "1급",
+    "explanation": [
+      "아파트 지상 43층 >= 30층",
+      "아파트 높이 127m >= 120m"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "노유자시설",
+    "num_floors": 4,
+    "num_underground_floors": 1,
+    "total_floor_area": 10281,
+    "height": 12.9,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        true
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "수련시설",
+    "num_floors": 3,
+    "num_underground_floors": 0,
+    "total_floor_area": 2463,
+    "height": 10.4,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "수련시설",
+    "num_floors": 3,
+    "num_underground_floors": 0,
+    "total_floor_area": 1999,
+    "height": 9.1,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "판매시설",
+    "num_floors": 4,
+    "num_underground_floors": 1,
+    "total_floor_area": 5678,
+    "height": 12.1,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 64,
+    "num_underground_floors": 4,
+    "total_floor_area": 101319,
+    "height": 188.7,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 64층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 8,
+    "num_underground_floors": 1,
+    "total_floor_area": 6285,
+    "height": 25.4,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "문화 및 집회시설",
+    "num_floors": 6,
+    "num_underground_floors": 0,
+    "total_floor_area": 2831,
+    "height": 20.0,
+    "correct_answer": "2급",
+    "explanation": [
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "수련시설",
+    "num_floors": 5,
+    "num_underground_floors": 0,
+    "total_floor_area": 1395,
+    "height": 15.1,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "의료시설",
+    "num_floors": 16,
+    "num_underground_floors": 3,
+    "total_floor_area": 10510,
+    "height": 51.6,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 16층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 61,
+    "num_underground_floors": 5,
+    "total_floor_area": 97009,
+    "height": 185.7,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 61층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공장",
+    "num_floors": 1,
+    "num_underground_floors": 0,
+    "total_floor_area": 2499,
+    "height": 3.4,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 40,
+    "num_underground_floors": 2,
+    "total_floor_area": 45736,
+    "height": 115.9,
+    "correct_answer": "1급",
+    "explanation": [
+      "아파트 지상 40층 >= 30층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "교육연구시설",
+    "num_floors": 6,
+    "num_underground_floors": 3,
+    "total_floor_area": 30872,
+    "height": 18.1,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 30,872㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "의료시설",
+    "num_floors": 5,
+    "num_underground_floors": 1,
+    "total_floor_area": 310,
+    "height": 15.7,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "문화 및 집회시설",
+    "num_floors": 7,
+    "num_underground_floors": 0,
+    "total_floor_area": 3776,
+    "height": 23.1,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 34,
+    "num_underground_floors": 4,
+    "total_floor_area": 44706,
+    "height": 95.7,
+    "correct_answer": "1급",
+    "explanation": [
+      "아파트 지상 34층 >= 30층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "노유자시설",
+    "num_floors": 7,
+    "num_underground_floors": 1,
+    "total_floor_area": 9905,
+    "height": 24.4,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        true
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "위락시설",
+    "num_floors": 3,
+    "num_underground_floors": 1,
+    "total_floor_area": 8779,
+    "height": 9.6,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 4,
+    "num_underground_floors": 1,
+    "total_floor_area": 2063,
+    "height": 12.2,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 11,
+    "num_underground_floors": 1,
+    "total_floor_area": 14112,
+    "height": 35.9,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 11층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 5,
+    "num_underground_floors": 0,
+    "total_floor_area": 3684,
+    "height": 15.4,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "창고시설",
+    "num_floors": 5,
+    "num_underground_floors": 2,
+    "total_floor_area": 21937,
+    "height": 15.6,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 21,937㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 5,
+    "num_underground_floors": 1,
+    "total_floor_area": 1528,
+    "height": 17.1,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 9,
+    "num_underground_floors": 3,
+    "total_floor_area": 25126,
+    "height": 31.0,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 25,126㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 63,
+    "num_underground_floors": 3,
+    "total_floor_area": 111029,
+    "height": 198.2,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 63층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 3,
+    "num_underground_floors": 0,
+    "total_floor_area": 9734,
+    "height": 9.0,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 51,
+    "num_underground_floors": 4,
+    "total_floor_area": 126984,
+    "height": 150.4,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 51층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 38,
+    "num_underground_floors": 6,
+    "total_floor_area": 102727,
+    "height": 126.6,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 전체 44층(지상38+지하6) >= 30층",
+      "비아파트 높이 127m >= 120m",
+      "비아파트 연면적 102,727㎡ >= 100,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "의료시설",
+    "num_floors": 5,
+    "num_underground_floors": 0,
+    "total_floor_area": 510,
+    "height": 16.5,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 63,
+    "num_underground_floors": 5,
+    "total_floor_area": 82560,
+    "height": 198.0,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 63층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 3,
+    "num_underground_floors": 1,
+    "total_floor_area": 2293,
+    "height": 9.2,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 61,
+    "num_underground_floors": 4,
+    "total_floor_area": 97973,
+    "height": 180.1,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 61층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "판매시설",
+    "num_floors": 25,
+    "num_underground_floors": 3,
+    "total_floor_area": 131417,
+    "height": 77.6,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 연면적 131,417㎡ >= 100,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 61,
+    "num_underground_floors": 4,
+    "total_floor_area": 101884,
+    "height": 179.9,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 61층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "교육연구시설",
+    "num_floors": 23,
+    "num_underground_floors": 5,
+    "total_floor_area": 114446,
+    "height": 74.2,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 연면적 114,446㎡ >= 100,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 31,
+    "num_underground_floors": 3,
+    "total_floor_area": 37905,
+    "height": 87.6,
+    "correct_answer": "1급",
+    "explanation": [
+      "아파트 지상 31층 >= 30층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공장",
+    "num_floors": 7,
+    "num_underground_floors": 1,
+    "total_floor_area": 47394,
+    "height": 24.0,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 47,394㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 4,
+    "num_underground_floors": 2,
+    "total_floor_area": 4255,
+    "height": 13.1,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "의료시설",
+    "num_floors": 6,
+    "num_underground_floors": 0,
+    "total_floor_area": 6569,
+    "height": 20.6,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "수련시설",
+    "num_floors": 5,
+    "num_underground_floors": 0,
+    "total_floor_area": 2060,
+    "height": 15.3,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 55,
+    "num_underground_floors": 2,
+    "total_floor_area": 100517,
+    "height": 154.1,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 55층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "판매시설",
+    "num_floors": 5,
+    "num_underground_floors": 1,
+    "total_floor_area": 1287,
+    "height": 17.1,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 62,
+    "num_underground_floors": 5,
+    "total_floor_area": 148903,
+    "height": 183.8,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 62층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "교육연구시설",
+    "num_floors": 8,
+    "num_underground_floors": 1,
+    "total_floor_area": 4142,
+    "height": 27.0,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 5,
+    "num_underground_floors": 1,
+    "total_floor_area": 2494,
+    "height": 17.4,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 57,
+    "num_underground_floors": 5,
+    "total_floor_area": 129036,
+    "height": 168.5,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 57층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 5,
+    "num_underground_floors": 0,
+    "total_floor_area": 1784,
+    "height": 16.4,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "노유자시설",
+    "num_floors": 3,
+    "num_underground_floors": 0,
+    "total_floor_area": 8041,
+    "height": 10.2,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        true
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 43,
+    "num_underground_floors": 3,
+    "total_floor_area": 55560,
+    "height": 124.4,
+    "correct_answer": "1급",
+    "explanation": [
+      "아파트 지상 43층 >= 30층",
+      "아파트 높이 124m >= 120m"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 61,
+    "num_underground_floors": 2,
+    "total_floor_area": 116512,
+    "height": 184.8,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 61층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "의료시설",
+    "num_floors": 10,
+    "num_underground_floors": 2,
+    "total_floor_area": 27202,
+    "height": 30.1,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 27,202㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 17,
+    "num_underground_floors": 2,
+    "total_floor_area": 130768,
+    "height": 57.6,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 연면적 130,768㎡ >= 100,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 31,
+    "num_underground_floors": 4,
+    "total_floor_area": 37223,
+    "height": 89.0,
+    "correct_answer": "1급",
+    "explanation": [
+      "아파트 지상 31층 >= 30층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 5,
+    "num_underground_floors": 1,
+    "total_floor_area": 2112,
+    "height": 16.5,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "교육연구시설",
+    "num_floors": 2,
+    "num_underground_floors": 0,
+    "total_floor_area": 1857,
+    "height": 6.5,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 9,
+    "num_underground_floors": 0,
+    "total_floor_area": 9433,
+    "height": 27.0,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 5,
+    "num_underground_floors": 1,
+    "total_floor_area": 413,
+    "height": 15.3,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "판매시설",
+    "num_floors": 10,
+    "num_underground_floors": 1,
+    "total_floor_area": 12532,
+    "height": 32.3,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 1,
+    "num_underground_floors": 1,
+    "total_floor_area": 681,
+    "height": 3.3,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 60,
+    "num_underground_floors": 2,
+    "total_floor_area": 112591,
+    "height": 172.6,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 60층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 9,
+    "num_underground_floors": 2,
+    "total_floor_area": 26034,
+    "height": 28.5,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 26,034㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "노유자시설",
+    "num_floors": 10,
+    "num_underground_floors": 1,
+    "total_floor_area": 2599,
+    "height": 33.8,
+    "correct_answer": "2급",
+    "explanation": [
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        true
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 47,
+    "num_underground_floors": 2,
+    "total_floor_area": 58429,
+    "height": 133.6,
+    "correct_answer": "1급",
+    "explanation": [
+      "아파트 지상 47층 >= 30층",
+      "아파트 높이 134m >= 120m"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 15,
+    "num_underground_floors": 2,
+    "total_floor_area": 13746,
+    "height": 51.5,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 15층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "의료시설",
+    "num_floors": 9,
+    "num_underground_floors": 2,
+    "total_floor_area": 3315,
+    "height": 30.8,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 2,
+    "num_underground_floors": 0,
+    "total_floor_area": 1117,
+    "height": 6.9,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "교육연구시설",
+    "num_floors": 3,
+    "num_underground_floors": 1,
+    "total_floor_area": 1643,
+    "height": 9.2,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 64,
+    "num_underground_floors": 4,
+    "total_floor_area": 95572,
+    "height": 182.5,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 64층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 61,
+    "num_underground_floors": 2,
+    "total_floor_area": 139245,
+    "height": 183.1,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 61층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 1,
+    "num_underground_floors": 0,
+    "total_floor_area": 2473,
+    "height": 3.3,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "수련시설",
+    "num_floors": 10,
+    "num_underground_floors": 0,
+    "total_floor_area": 9316,
+    "height": 32.7,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 4,
+    "num_underground_floors": 1,
+    "total_floor_area": 732,
+    "height": 12.9,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 45,
+    "num_underground_floors": 2,
+    "total_floor_area": 55339,
+    "height": 127.2,
+    "correct_answer": "1급",
+    "explanation": [
+      "아파트 지상 45층 >= 30층",
+      "아파트 높이 127m >= 120m"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 2,
+    "num_underground_floors": 1,
+    "total_floor_area": 1625,
+    "height": 6.9,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 2,
+    "num_underground_floors": 0,
+    "total_floor_area": 396,
+    "height": 6.7,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "의료시설",
+    "num_floors": 10,
+    "num_underground_floors": 0,
+    "total_floor_area": 10261,
+    "height": 32.3,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 2,
+    "num_underground_floors": 1,
+    "total_floor_area": 451,
+    "height": 6.1,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "창고시설",
+    "num_floors": 10,
+    "num_underground_floors": 1,
+    "total_floor_area": 9136,
+    "height": 34.1,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "의료시설",
+    "num_floors": 24,
+    "num_underground_floors": 2,
+    "total_floor_area": 111754,
+    "height": 83.1,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 연면적 111,754㎡ >= 100,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 5,
+    "num_underground_floors": 1,
+    "total_floor_area": 30682,
+    "height": 16.8,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 30,682㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "판매시설",
+    "num_floors": 7,
+    "num_underground_floors": 0,
+    "total_floor_area": 6105,
+    "height": 21.7,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "종교시설",
+    "num_floors": 5,
+    "num_underground_floors": 2,
+    "total_floor_area": 3743,
+    "height": 17.2,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "판매시설",
+    "num_floors": 4,
+    "num_underground_floors": 1,
+    "total_floor_area": 1079,
+    "height": 12.2,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "의료시설",
+    "num_floors": 9,
+    "num_underground_floors": 1,
+    "total_floor_area": 7272,
+    "height": 30.9,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "노유자시설",
+    "num_floors": 16,
+    "num_underground_floors": 1,
+    "total_floor_area": 11969,
+    "height": 49.1,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 16층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        true
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 4,
+    "num_underground_floors": 1,
+    "total_floor_area": 1296,
+    "height": 14.0,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 64,
+    "num_underground_floors": 2,
+    "total_floor_area": 115058,
+    "height": 190.7,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 64층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "판매시설",
+    "num_floors": 4,
+    "num_underground_floors": 0,
+    "total_floor_area": 1063,
+    "height": 13.3,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "창고시설",
+    "num_floors": 4,
+    "num_underground_floors": 2,
+    "total_floor_area": 6920,
+    "height": 13.0,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "항공기 및 자동차 관련 시설",
+    "num_floors": 9,
+    "num_underground_floors": 2,
+    "total_floor_area": 35562,
+    "height": 31.3,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 35,562㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 3,
+    "num_underground_floors": 1,
+    "total_floor_area": 5441,
+    "height": 10.0,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "문화 및 집회시설",
+    "num_floors": 7,
+    "num_underground_floors": 2,
+    "total_floor_area": 10740,
+    "height": 21.3,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "창고시설",
+    "num_floors": 16,
+    "num_underground_floors": 3,
+    "total_floor_area": 13374,
+    "height": 53.6,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 16층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 7,
+    "num_underground_floors": 1,
+    "total_floor_area": 7751,
+    "height": 21.0,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "교육연구시설",
+    "num_floors": 29,
+    "num_underground_floors": 3,
+    "total_floor_area": 96176,
+    "height": 163.7,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 전체 32층(지상29+지하3) >= 30층",
+      "비아파트 높이 164m >= 120m"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 52,
+    "num_underground_floors": 2,
+    "total_floor_area": 136606,
+    "height": 147.6,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 52층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 31,
+    "num_underground_floors": 2,
+    "total_floor_area": 51138,
+    "height": 90.6,
+    "correct_answer": "1급",
+    "explanation": [
+      "아파트 지상 31층 >= 30층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "문화 및 집회시설",
+    "num_floors": 6,
+    "num_underground_floors": 3,
+    "total_floor_area": 28182,
+    "height": 20.1,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 28,182㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 7,
+    "num_underground_floors": 2,
+    "total_floor_area": 33105,
+    "height": 22.9,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 33,105㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 53,
+    "num_underground_floors": 3,
+    "total_floor_area": 145323,
+    "height": 168.2,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 53층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 3,
+    "num_underground_floors": 0,
+    "total_floor_area": 13438,
+    "height": 9.6,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "문화 및 집회시설",
+    "num_floors": 15,
+    "num_underground_floors": 2,
+    "total_floor_area": 9064,
+    "height": 49.1,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 15층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 4,
+    "num_underground_floors": 1,
+    "total_floor_area": 1338,
+    "height": 13.5,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공장",
+    "num_floors": 4,
+    "num_underground_floors": 1,
+    "total_floor_area": 2104,
+    "height": 12.7,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 5,
+    "num_underground_floors": 0,
+    "total_floor_area": 1724,
+    "height": 15.3,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 12,
+    "num_underground_floors": 1,
+    "total_floor_area": 10530,
+    "height": 40.7,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 12층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "판매시설",
+    "num_floors": 28,
+    "num_underground_floors": 7,
+    "total_floor_area": 78569,
+    "height": 157.2,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 전체 35층(지상28+지하7) >= 30층",
+      "비아파트 높이 157m >= 120m"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 4,
+    "num_underground_floors": 0,
+    "total_floor_area": 2192,
+    "height": 12.8,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 6,
+    "num_underground_floors": 0,
+    "total_floor_area": 12759,
+    "height": 19.4,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 30,
+    "num_underground_floors": 3,
+    "total_floor_area": 62624,
+    "height": 162.0,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 전체 33층(지상30+지하3) >= 30층",
+      "비아파트 높이 162m >= 120m"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 1,
+    "num_underground_floors": 0,
+    "total_floor_area": 599,
+    "height": 3.0,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 20,
+    "num_underground_floors": 2,
+    "total_floor_area": 12375,
+    "height": 67.3,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 20층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 54,
+    "num_underground_floors": 4,
+    "total_floor_area": 101178,
+    "height": 167.2,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 54층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "창고시설",
+    "num_floors": 26,
+    "num_underground_floors": 5,
+    "total_floor_area": 78477,
+    "height": 155.5,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 전체 31층(지상26+지하5) >= 30층",
+      "비아파트 높이 156m >= 120m"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "교육연구시설",
+    "num_floors": 8,
+    "num_underground_floors": 1,
+    "total_floor_area": 11932,
+    "height": 27.9,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 2,
+    "num_underground_floors": 0,
+    "total_floor_area": 2300,
+    "height": 6.2,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공장",
+    "num_floors": 9,
+    "num_underground_floors": 0,
+    "total_floor_area": 5681,
+    "height": 31.5,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 55,
+    "num_underground_floors": 2,
+    "total_floor_area": 81660,
+    "height": 169.6,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 55층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 5,
+    "num_underground_floors": 1,
+    "total_floor_area": 42588,
+    "height": 16.3,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 42,588㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 10,
+    "num_underground_floors": 2,
+    "total_floor_area": 4506,
+    "height": 32.2,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 58,
+    "num_underground_floors": 3,
+    "total_floor_area": 109256,
+    "height": 165.6,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 58층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "판매시설",
+    "num_floors": 5,
+    "num_underground_floors": 1,
+    "total_floor_area": 2314,
+    "height": 17.4,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 27,
+    "num_underground_floors": 6,
+    "total_floor_area": 65713,
+    "height": 114.5,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 전체 33층(지상27+지하6) >= 30층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 5,
+    "num_underground_floors": 1,
+    "total_floor_area": 1636,
+    "height": 15.1,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 1,
+    "num_underground_floors": 0,
+    "total_floor_area": 2499,
+    "height": 3.1,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 3,
+    "num_underground_floors": 1,
+    "total_floor_area": 1774,
+    "height": 10.1,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 60,
+    "num_underground_floors": 4,
+    "total_floor_area": 98909,
+    "height": 172.8,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 60층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "문화 및 집회시설",
+    "num_floors": 28,
+    "num_underground_floors": 7,
+    "total_floor_area": 53365,
+    "height": 194.3,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 전체 35층(지상28+지하7) >= 30층",
+      "비아파트 높이 194m >= 120m"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 4,
+    "num_underground_floors": 0,
+    "total_floor_area": 698,
+    "height": 12.5,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공장",
+    "num_floors": 15,
+    "num_underground_floors": 2,
+    "total_floor_area": 8584,
+    "height": 45.4,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 15층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "수련시설",
+    "num_floors": 6,
+    "num_underground_floors": 0,
+    "total_floor_area": 8126,
+    "height": 20.3,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "판매시설",
+    "num_floors": 5,
+    "num_underground_floors": 1,
+    "total_floor_area": 1221,
+    "height": 17.4,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "근린생활시설",
+    "num_floors": 5,
+    "num_underground_floors": 0,
+    "total_floor_area": 2061,
+    "height": 16.1,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "위락시설",
+    "num_floors": 9,
+    "num_underground_floors": 3,
+    "total_floor_area": 32860,
+    "height": 30.7,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 32,860㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 52,
+    "num_underground_floors": 3,
+    "total_floor_area": 138121,
+    "height": 162.4,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 52층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "업무시설",
+    "num_floors": 3,
+    "num_underground_floors": 2,
+    "total_floor_area": 14208,
+    "height": 9.7,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 56,
+    "num_underground_floors": 4,
+    "total_floor_area": 85817,
+    "height": 172.7,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 56층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "판매시설",
+    "num_floors": 4,
+    "num_underground_floors": 1,
+    "total_floor_area": 3501,
+    "height": 13.3,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "수련시설",
+    "num_floors": 4,
+    "num_underground_floors": 2,
+    "total_floor_area": 8939,
+    "height": 13.7,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 41,
+    "num_underground_floors": 1,
+    "total_floor_area": 23312,
+    "height": 117.1,
+    "correct_answer": "1급",
+    "explanation": [
+      "아파트 지상 41층 >= 30층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "창고시설",
+    "num_floors": 10,
+    "num_underground_floors": 2,
+    "total_floor_area": 18382,
+    "height": 31.0,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 18,382㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 43,
+    "num_underground_floors": 2,
+    "total_floor_area": 54247,
+    "height": 123.7,
+    "correct_answer": "1급",
+    "explanation": [
+      "아파트 지상 43층 >= 30층",
+      "아파트 높이 124m >= 120m"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 6,
+    "num_underground_floors": 2,
+    "total_floor_area": 7772,
+    "height": 18.7,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "숙박시설",
+    "num_floors": 9,
+    "num_underground_floors": 2,
+    "total_floor_area": 9204,
+    "height": 31.0,
+    "correct_answer": "2급",
+    "explanation": [
+      "옥내소화전설비 설치 대상 -> 2급",
+      "스프링클러설비 설치 대상 -> 2급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "문화 및 집회시설",
+    "num_floors": 20,
+    "num_underground_floors": 2,
+    "total_floor_area": 13907,
+    "height": 64.4,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 지상 20층 >= 11층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "교육연구시설",
+    "num_floors": 29,
+    "num_underground_floors": 3,
+    "total_floor_area": 104460,
+    "height": 98.8,
+    "correct_answer": "특급",
+    "explanation": [
+      "비아파트 전체 32층(지상29+지하3) >= 30층",
+      "비아파트 연면적 104,460㎡ >= 100,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "판매시설",
+    "num_floors": 5,
+    "num_underground_floors": 0,
+    "total_floor_area": 1580,
+    "height": 17.2,
+    "correct_answer": "3급",
+    "explanation": [
+      "자동화재탐지설비 설치 대상 -> 3급"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        false
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 32,
+    "num_underground_floors": 1,
+    "total_floor_area": 26127,
+    "height": 92.2,
+    "correct_answer": "1급",
+    "explanation": [
+      "아파트 지상 32층 >= 30층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "운동시설",
+    "num_floors": 10,
+    "num_underground_floors": 3,
+    "total_floor_area": 19081,
+    "height": 33.5,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 19,081㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 47,
+    "num_underground_floors": 2,
+    "total_floor_area": 46667,
+    "height": 137.7,
+    "correct_answer": "1급",
+    "explanation": [
+      "아파트 지상 47층 >= 30층",
+      "아파트 높이 138m >= 120m"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 52,
+    "num_underground_floors": 2,
+    "total_floor_area": 84400,
+    "height": 154.9,
+    "correct_answer": "특급",
+    "explanation": [
+      "아파트 지상 52층 >= 50층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "의료시설",
+    "num_floors": 5,
+    "num_underground_floors": 1,
+    "total_floor_area": 35343,
+    "height": 15.6,
+    "correct_answer": "1급",
+    "explanation": [
+      "비아파트 연면적 35,343㎡ >= 15,000㎡"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        true
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  },
+  {
+    "building_type_label": "공동주택",
+    "num_floors": 39,
+    "num_underground_floors": 4,
+    "total_floor_area": 47402,
+    "height": 111.1,
+    "correct_answer": "1급",
+    "explanation": [
+      "아파트 지상 39층 >= 30층"
+    ],
+    "grade_related_facilities": [
+      [
+        "옥내소화전설비",
+        true
+      ],
+      [
+        "스프링클러설비",
+        false
+      ],
+      [
+        "물분무등소화설비",
+        false
+      ],
+      [
+        "간이스프링클러설비",
+        false
+      ],
+      [
+        "자동화재탐지설비",
+        true
+      ]
+    ]
+  }
+]

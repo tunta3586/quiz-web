@@ -1,0 +1,17 @@
+{
+  "name": "소방안전 퀴즈",
+  "short_name": "소방퀴즈",
+  "description": "소방안전관리대상물 등급 및 소방시설 판별 퀴즈",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F0F4F8",
+  "theme_color": "#2C3E50",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect fill='%232C3E50' width='512' height='512' rx='80'/><text x='256' y='340' text-anchor='middle' fill='white' font-size='280' font-weight='bold' font-family='sans-serif'>Q</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
